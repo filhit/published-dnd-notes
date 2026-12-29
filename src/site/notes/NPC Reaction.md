@@ -1,5 +1,5 @@
 ---
-{"tags":["rules"],"dg-publish":true,"permalink":"/npc-reaction/","dgPassFrontmatter":true}
+{"tags":["rules"],"dg-publish":true,"permalink":"/npc-reaction/","dgPassFrontmatter":true,"dg-note-properties":{"tags":["rules"]}}
 ---
 
 

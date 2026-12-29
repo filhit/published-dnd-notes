@@ -1,5 +1,5 @@
 ---
-{"tags":["персонаж"],"campaign":"Oneshots/BurningWheel","dg-publish":true,"permalink":"/gamli-hamarrheim/","dgPassFrontmatter":true}
+{"tags":["персонаж"],"campaign":"Oneshots/BurningWheel","dg-publish":true,"permalink":"/gamli-hamarrheim/","dgPassFrontmatter":true,"dg-note-properties":{"tags":["персонаж"],"campaign":"Oneshots/BurningWheel"}}
 ---
 
 1. Я тщеславен, и докажу дварфам что достоин уважения своим путем. Я найду место для своей будущей темнометаллической кузни. (*Я построю собственную кузню*)
