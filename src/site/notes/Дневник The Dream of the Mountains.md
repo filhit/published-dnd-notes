@@ -1,5 +1,5 @@
 ---
-{"campaign":"The Dream of the Mountains","dg-publish":true,"dg-permalink":"the-dream-of-the-mountains-journal","permalink":"/the-dream-of-the-mountains-journal/","dgPassFrontmatter":true}
+{"campaign":"The Dream of the Mountains","dg-publish":true,"dg-permalink":"the-dream-of-the-mountains-journal","permalink":"/the-dream-of-the-mountains-journal/","dgPassFrontmatter":true,"dg-note-properties":{"campaign":"The Dream of the Mountains"}}
 ---
 
 
